@@ -1,0 +1,3 @@
+\\dc1\doc\Matkin\asm\3 курс\soft\jwasm\JWasm211bw.zip
+\\dc1\doc\Matkin\asm\3 курс\soft\jwasm\wininc\WinInc208.zip
+\\dc1\doc\Matkin\asm\3 курс\soft\masm64.zip
