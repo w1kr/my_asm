@@ -1,0 +1,8 @@
+﻿  Assembling chess.asm...
+chess.asm(67): warning A4014: instructions and initialized data not supported in BSS segments
+  Assembling main.asm...
+main.asm(176): warning A6004: procedure argument or local not referenced : hPrevInstance
+main.asm(176): warning A6004: procedure argument or local not referenced : szCmdLine
+main.asm(176): warning A6004: procedure argument or local not referenced : iCmdShow
+main.asm(391): warning A6004: procedure argument or local not referenced : pen
+  asm_prog.vcxproj -> C:\Users\wlkr\Desktop\asm\my_asm\10\hw\Debug\chess_asm.exe
